@@ -1,0 +1,13 @@
+# Compiled binaries & object files
+*.o
+*.out
+*.exe
+mysh
+a.out
+
+# IDE / OS metadata
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+~$*.pptx
