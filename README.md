@@ -172,7 +172,7 @@ Goodbye!
 
 ---
 
-## 👥 Team & Documentation
+## 👥 Team &  Documentation
 
 Created for **Operating Systems (`22AIE202`) — Group 5** (October 2025):
 
